@@ -57,7 +57,7 @@ export default function Hero() {
               </div>
               <div className="masthead-dl-row">
                 <dt>Academic Standing</dt>
-                <dd className="tabular-meta">CGPA 9.1 / 10.0 · Ranked 6th / 148</dd>
+                <dd className="tabular-meta">CGPA 9.13 / 10.0 · Ranked 6th / 148</dd>
               </div>
             </dl>
           </aside>

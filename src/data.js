@@ -18,7 +18,7 @@ export const education = [
     degree: "B.Tech. in Computer Science and Engineering (Bioinformatics)",
     institution: "Vellore Institute of Technology, Vellore",
     duration: "2023 – 2027",
-    gpa: "9.1 / 10.0",
+    gpa: "9.13 / 10.0",
     rank: "Rank 6 / 148",
     honors: "Recipient of the VIT Merit Scholarship (2025–2026) for academic excellence, ranking 6th out of 148 in the cohort."
   }
