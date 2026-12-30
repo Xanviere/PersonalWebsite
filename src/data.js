@@ -36,8 +36,7 @@ export const research = [
       { name: "Ashish R. Hota", affiliation: "IIT Kharagpur" }
     ],
     description: "Formulated two adaptive variants of the Constraint Lower Confidence Bound algorithm, sliding-window (SW-CON-LCB) and exponentially discounted (D-CON-LCB), for piecewise-stationary environments with abrupt shifts in reward and constraint distributions. Derived finite-time theoretical upper bounds on expected suboptimal and infeasible arm selections, proving O(T^{(1+ν)/2}) regret growth under O(T^ν) breakpoints, and validated the guarantees on clinical antimicrobial resistance (AMR) datasets.",
-    status: "Under Review",
-    statusNote: "3 reviews received · Rebuttals submitted",
+    status: "Accepted",
     venue: "Transactions on Machine Learning Research (TMLR)",
     tags: ["Constrained Bandits", "Non-Stationary Environments", "Finite-Time Regret Bounds"],
     link: "https://openreview.net/pdf?id=Hi6Jwtya6x",
