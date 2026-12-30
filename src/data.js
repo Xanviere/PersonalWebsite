@@ -91,6 +91,14 @@ export const research = [
 export const ongoingProjects = [
   {
     id: 1,
+    title: "Research Intern, IIT Kharagpur",
+    duration: "Jan. 2027 – Apr. 2027",
+    department: "Dept. of Electrical Engineering",
+    advisor: "Dr. Ashish R. Hota",
+    description: "Funded under the ANRF Advanced Research Grant (ARG) project \"Learning to Secure Networked Control Systems.\" Investigating partially observable Markov decision processes (POMDPs), restless bandits, and mean-field games."
+  },
+  {
+    id: 2,
     title: "Stochastic Modeling of Synaptic Vesicle Release",
     duration: "Jul. 2026 – Present",
     advisor: "Dr. Abhyudai Singh",

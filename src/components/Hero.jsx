@@ -48,6 +48,10 @@ export default function Hero() {
                 <dd>Online Learning (Multi-Armed Bandits, MDPs), Stochastic Optimization, Systems & Computational Biology</dd>
               </div>
               <div className="masthead-dl-row">
+                <dt>Research Position</dt>
+                <dd className="tabular-meta">Research Intern, IIT Kharagpur (Jan. – Apr. 2027)</dd>
+              </div>
+              <div className="masthead-dl-row">
                 <dt>Degree</dt>
                 <dd>B.Tech. CSE (Bioinformatics), VIT (2023 – 2027)</dd>
               </div>
